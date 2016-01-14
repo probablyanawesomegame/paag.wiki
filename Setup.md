@@ -1,4 +1,4 @@
-One-time setup
+****One-time setup
 ================
 1. Install [Python 3](https://www.python.org/downloads/). During the installation dialogue, be sure to check the "Add Python 3.x to PATH" check box.
 2. In your terminal, run `pip3 install GitPython`.
@@ -8,7 +8,7 @@ One-time setup
 
 Usage
 =======
-* Use `lock.py` to lock the game. _Only work on the game when it is locked._ It will automatically get the updates anyone else has made. Make sure you're using the file with `.py` as a `lock` with no extension may exist if the game is currently locked.
+* Use `lock.py` to lock the game. **Only work on the game when it is locked.** It will automatically get the updates anyone else has made. Make sure you're using the file with `.py` as a `lock` with no extension may exist if the game is currently locked.
 * Use `unlock.py` to unlock the game. It will automatically save your changes to the repository.
 * Use `reset.py` to prepare a new folder for use or clear all local changes in an existing version of the project (i.e. reset to what is on the online repository).
 
