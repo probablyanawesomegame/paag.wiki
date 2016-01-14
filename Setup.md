@@ -10,7 +10,7 @@ Usage
 =======
 * Use `lock.py` to lock the game. It will automatically get the updates anyone else has made. Make sure you're using the file with `.py` as a `lock` with no extension may exist if the game is currently locked.
 * Use `unlock.py` to unlock the game. It will automatically save your changes to the repository.
-* Use `reset.py` to prepare a new folder for use or clear all local changes (i.e. reset to what is on the online repository).
+* Use `reset.py` to prepare a new folder for use or clear all local changes in an existing version of the project (i.e. reset to what is on the online repository).
 
 Important note
 ================
