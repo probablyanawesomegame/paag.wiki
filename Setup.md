@@ -1,4 +1,4 @@
-****One-time setup
+One-time setup
 ================
 1. Install [Python 3](https://www.python.org/downloads/). During the installation dialogue, be sure to check the "Add Python 3.x to PATH" check box.
 2. In your terminal, run `pip3 install GitPython`.
